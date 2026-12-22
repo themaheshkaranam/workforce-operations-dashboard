@@ -1,23 +1,17 @@
-# 📊 Workforce Operations Dashboard
+# Workforce Operations Dashboard
 
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Status](https://img.shields.io/badge/Status-Working-22c55e?style=for-the-badge)
 
-Interactive dashboard for workforce program health, SLA and partner performance. Built by **Mahesh Karanam** — Operations Director | Workforce Solutions | MSP Partnerships | Global Delivery.
+I built this dashboard to see program health, SLA and partner performance in one place. I lead operations across workforce solutions, MSP partnerships and global delivery.
 
-## ▶ Run
-Open `index.html` in a browser. Filter by region; edit the `DATA` array with real program data (sample data included).
+Open `index.html` in your browser. You can filter by region. Replace the sample data with your own program data when you use it.
 
-## 🧭 Operating Model
 ```mermaid
 flowchart LR
- A[Demand] --> B[Intake & Clarity] --> C[Partner Alignment] --> D[Global Delivery] --> E[Governance & SLA] --> F[Continuous Improvement]
+ A[Demand] --> B[Intake and clarity] --> C[Partner alignment] --> D[Global delivery] --> E[Governance and SLA] --> F[Learn and improve]
  F --> A
 ```
 
-| KPI | Meaning |
-|---|---|
-| Health % | Overall program health |
-| SLA % | Service-level attainment |
-| Open actions | Governance actions awaiting closure |
+Health shows overall program health. SLA shows service level attainment. Open actions shows governance work still waiting for closure.
 
-🌐 [maheshkaranam.com](https://maheshkaranam.com) · 💼 [LinkedIn](https://www.linkedin.com/in/maheshkaranam/)
+My website is [maheshkaranam.com](https://maheshkaranam.com). I also write on [LinkedIn](https://www.linkedin.com/in/maheshkaranam/).
